@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = ["rusty-slang","rusty-slang-sys"]
+
+[workspace.dependencies]
+rusty-slang-sys.path = "rusty-slang-sys"
+
+reqwest = { version = "0.12", features = ["blocking"] }
+zip = "6.0.0"
+bindgen = "0.72.1"
